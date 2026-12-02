@@ -11,7 +11,7 @@
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=E94560&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Hafid+%F0%9F%91%8B;Front-End+Developer+in+Progress;Full-Stack+Development+Student;Building+Projects+and+Learning+Every+Day;Turning+Ideas+Into+Web+Experiences" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=E94560&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Hafid+%F0%9F%91%8B;Developer+in+Progress;Full-Stack+Development+Student;Building+Projects+and+Learning+Every+Day;Turning+Ideas+Into+Web+Experiences" alt="Typing SVG"/>
 
   <br/>
 
