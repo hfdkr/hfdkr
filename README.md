@@ -3,7 +3,7 @@
 
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,50:16213E,100:0F3460&height=230&section=header&text=Hafid%20Karkouch&fontSize=48&fontColor=E94560&animation=fadeIn&fontAlignY=36&desc=Front-End%20Developer%20%7C%20Full-Stack%20Development%20Student&descSize=16&descAlignY=56&descAlign=50" alt="Hafid Karkouch"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,50:16213E,100:0F3460&height=230&section=header&text=Hafid%20Karkouch&fontSize=48&fontColor=E94560&animation=fadeIn&fontAlignY=36&desc=Developer%20%7C%20Full-Stack%20Development%20Student&descSize=16&descAlignY=56&descAlign=50" alt="Hafid Karkouch"/>
 
 </div>
 
