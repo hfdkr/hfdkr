@@ -1,4 +1,8 @@
 <p align="center">
+  <a href="https://hafid-pearl.vercel.app"><img src="hero-3d.webp" width="100%" alt="A 3D retro computer with a smiling face waves hello. Its screen says: Hi, I'm Hafid. Hire me, PFE 2027. Cubes named JS, React, Node, SQL, HTML, CSS, Git, API and Figma orbit around it."></a>
+</p>
+
+<p align="center">
   <img src="terminal.svg" width="100%" alt="Hafid Karkouch, second-year full-stack student at eWA Digitale in Agadir, Morocco. Open to a PFE internship from mid-March 2027.">
 </p>
 
