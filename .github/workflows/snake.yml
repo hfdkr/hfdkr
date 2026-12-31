@@ -19,8 +19,8 @@ jobs:
         with:
           github_user_name: hfdkr
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#0b0c11&color_dots=#e7e6e0,#c3ccf7,#8ea3f2,#5872e8,#2d4fe0
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#f1f0eb&color_dots=#161922,#26315c,#3f529c,#6079d6,#7f9aff
+            dist/github-contribution-grid-snake.svg?color_snake=#0a0f0d&color_dots=#ebedf0,#b6efcf,#6fd89f,#2fae6b,#13703e
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#ffc24b&color_dots=#141c18,#0c4527,#13703e,#24b868,#3dff8f
 
       - name: Push snake animation to output branch
         uses: crazy-max/ghaction-github-pages@v4
