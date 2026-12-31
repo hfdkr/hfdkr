@@ -2,7 +2,7 @@ name: Generate Snake Animation
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # régénère toutes les 6h
+    - cron: "0 */6 * * *" # every 6 hours
   workflow_dispatch: {}
   push:
     branches:
@@ -16,13 +16,11 @@ jobs:
     steps:
       - name: Generate the snake animation
         uses: Platane/snk@v3
-        id: snake-gif
         with:
           github_user_name: hfdkr
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-            dist/github-contribution-grid-snake.gif?color_snake=#E94560&color_dots=#1A1A2E,#16213E,#0F3460,#E94560
+            dist/github-contribution-grid-snake.svg?color_snake=#0b0c11&color_dots=#e7e6e0,#c3ccf7,#8ea3f2,#5872e8,#2d4fe0
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#f1f0eb&color_dots=#161922,#26315c,#3f529c,#6079d6,#7f9aff
 
       - name: Push snake animation to output branch
         uses: crazy-max/ghaction-github-pages@v4
