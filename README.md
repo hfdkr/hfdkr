@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://hafid-pearl.vercel.app"><img src="hero-3d.webp" width="100%" alt="A 3D retro computer with a smiling face waves hello. Its screen says: Hi, I'm Hafid. Hire me, PFE 2027. Cubes named JS, React, Node, SQL, HTML, CSS, Git, API and Figma orbit around it."></a>
+  <a href="https://hafid-pearl.vercel.app"><img src="hafid-3d.webp" width="100%" alt="Hafid as a 3D cartoon character, coding on his laptop in a Moroccan studio at night. He looks up and smiles while his skills float around him: React, JS, Node, API, SQL and CSS."></a>
 </p>
 
 <p align="center">
